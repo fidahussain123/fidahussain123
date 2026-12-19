@@ -1,19 +1,10 @@
-# Fida Hussain
+<a href="https://fidahussain.vercel.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fidahussain123/fidahussain123/main/pet/pet-dark.svg">
+    <img alt="a tiny pixel cat that lives on my commits. it says hi, i'm fida, then i build automations. it shows its mood, how many contributions it was fed this week, my streak, and it naps when i stop committing" src="https://raw.githubusercontent.com/fidahussain123/fidahussain123/main/pet/pet-light.svg" width="830">
+  </picture>
+</a>
 
-I'm a software engineer based in Bengaluru. Most of my work is automation: n8n workflows and AI features that replace manual, repetitive tasks, along with the web and mobile apps around them.
+**shipping lately:** n8n lead-generation pipelines for [callfills](https://callfills.com), and the react native app at krewsup
 
-At Krewsup, a gig-hiring startup, I work across the React Native app, the admin panels and identity verification with Aadhaar and face checks. Outside of that, I build lead-generation pipelines that find, enrich and score B2B companies automatically.
-
-## Projects
-
-- [ReportFlow AI](https://github.com/fidahussain123/Reportflow-AI) turns Google Ads and Meta Ads CSV exports into client-ready PDF reports with AI-written analysis.
-- [Zlean](https://github.com/fidahussain123/Zlean) is a car wash management system: a React Native app with an Express backend.
-- Callfills is a lead-generation engine built on scheduled n8n pipelines, with Apollo enrichment and Supabase storage. The code is private, but I'm glad to walk through it.
-
-## Tools I use most
-
-n8n, TypeScript, Python, Next.js, React Native, Node.js, Supabase, PostgreSQL, LLM APIs, Docker, AWS and Vercel.
-
-## Contact
-
-Email me at fidahussainsp123@gmail.com or find me on [LinkedIn](https://www.linkedin.com/in/fida-hussain-586248261/). My portfolio is at [fida-portfolio.onrender.com](https://fida-portfolio.onrender.com).
+**say hi** on [linkedin](https://www.linkedin.com/in/fida-hussain-586248261/) or by [email](mailto:fidahussainsp123@gmail.com)

@@ -1,0 +1,39 @@
+# Feeds the cat: redraws pet/pet-dark.svg and pet/pet-light.svg from my public
+# contribution graph, and commits them when the numbers change.
+name: feed the cat
+
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - pet/pet.py
+      - .github/workflows/pet.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pet
+
+jobs:
+  feed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # actions/checkout v7.0.1, pinned to its commit
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - name: draw the cat from my contribution graph
+        run: python3 pet/pet.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: save it if the numbers changed
+        run: |
+          git add pet/pet-dark.svg pet/pet-light.svg
+          if git diff --cached --quiet; then echo "nothing new to eat"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "feed the cat"
+          git push
