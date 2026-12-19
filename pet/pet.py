@@ -37,61 +37,160 @@ THEMES = {
     },
 }
 
-# Sprite colours: K outline, W fur, P inner ear, E eye, N nose, B blush, M mouth,
-# R bowl, F food.
+# Sprite colours: K outline, R bowl, F food. The lowercase letters are the cat's
+# fur, darkest (a) to lightest (t), picked from a photo of the real cat.
 INK = "#1e1b4b"
 SPRITE = {
-    "K": INK, "W": "#fdfcff", "P": "#f9a8d4", "E": INK, "N": "#f472b6",
-    "B": "#fbcfe8", "M": INK, "R": "#f472b6", "F": "#fbbf24",
+    "K": INK, "R": "#f472b6", "F": "#fbbf24",
+    "a": "#090705", "b": "#332b1f", "c": "#564b3c", "d": "#7a6145", "e": "#69645a",
+    "f": "#a2744e", "g": "#82796b", "h": "#9d886d", "i": "#948e85", "j": "#a99780",
+    "k": "#a5a098", "l": "#bfa686", "m": "#b8ac9c", "n": "#bdb7ad", "o": "#d5bea1",
+    "p": "#cbc5b9", "q": "#e5d3bb", "r": "#d8d5ce", "s": "#efe5d5", "t": "#fbf9f0",
 }
 
+# The cat, traced from a photo and shrunk to a 56 by 58 grid.
 CAT = [
-    "..KK..............KK..",
-    ".KWWK............KWWK.",
-    ".KWPWK..........KWPWK.",
-    ".KWPPWKKKKKKKKKKWPPWK.",
-    ".KWWWWWWWWWWWWWWWWWWK.",
-    "KWWWWWWWWWWWWWWWWWWWWK",
-    "KWWWWWWWWWWWWWWWWWWWWK",
-    "KWWWWEEWWWWWWWWEEWWWWK",
-    "KWWWWEEWWWWWWWWEEWWWWK",
-    "KWWWWEEWWWNNWWWEEWWWWK",
-    "KWBBWWWWMWMMWMWWWWBBWK",
-    "KWWWWWWWWMWWMWWWWWWWWK",
-    ".KWWWWWWWWWWWWWWWWWWK.",
-    "..KKWWWWWWWWWWWWWWKK..",
-    "..KWWWWWWWWWWWWWWWWK..",
-    ".KWWWWWWWWWWWWWWWWWWK.",
-    ".KWWWWWWWWWWWWWWWWWWK.",
-    ".KWWKWWKWWWWWWKWWKWWK.",
-    ".KKKKKKKKKKKKKKKKKKKK.",
+    "...............................................KK.......",
+    ".............................................KKghKK.....",
+    "........KK..................................KgghgeeK....",
+    ".......KmmK................................KhdghgeeK....",
+    "......KmnmmK..............................KgdgjheceK....",
+    "......KnkmhmK............................KhdhhjigceK....",
+    "......KnnmjhmK..........................KhdhhjkkgceK....",
+    "......KmkmmhlK.........................KhghhjkkieccK....",
+    "......KnpnmmjoK.......................KggghhknmkiecK....",
+    "......KmnnmnkjmK......................KhdgjmkkkigeeK....",
+    "......KnnmmjjjllK....................KmdejjknmiiigeK....",
+    "......KkmnmnjhhjK...................KhgejjkkkiiggeeK....",
+    "......KimnmhjgeeeKKKKKKKKKKKKKKKKKKKbeceeiiiikiiieK.....",
+    "......KippmjjhcceceeeeeceegeeccceeccceceggikkkkkkiK.....",
+    "......KgnpmmhigegeeggggergggegkkeeececggggiiikkmihK.....",
+    "......KgmnmjigeegkiennreenegggkcipkiggeeggigkkmiggK.....",
+    ".......KjmnngekrricerrnecgecceeeprpgcipmggimkmijhK......",
+    ".......KgpmiggrssibgppnigmkekkcinppibcpspggkmkkjdK......",
+    ".......KiggiprrsrmcgnmpnmmkggikkinngbgrsrmgcgkigK.......",
+    ".......KghnjgeinqolmomkkkniikkkgiknkgnrppkkkigigeK......",
+    ".......KhojbaaaabjoqqojmpmnknknignrrppgbaabemieecK......",
+    "......KgijcattaaaagosqmmpnkkkkkkkrssiattaaaaemgbK.......",
+    "......KgegcbtabbeaagstonmkkikknkptsgaatbaaaackkcbK......",
+    ".....KemstdgcaaaaaaaospmnjggiinkstnbbbbcaabcemigbK......",
+    "....KchqstidgaaaatdajtopojiegipmttcgeaaaaabtetrpcaK.....",
+    "...KccghostgecbabecagsmomojjjkpnpsbbjbaaaagcptrkebK.....",
+    "...KcddhhjnssmmmmjgbcjlllooooomnkkbbchccbceptrkgecK.....",
+    "...KcddghljimstttsjcehjlooooqomiiccelqqqsttpkiieecbK....",
+    "...KdhhhhhhjijmpsmegkghloooooollggccgqssnjiiiicegbbK....",
+    "..KcjllddhgggjekmgejgdfllllooollgekcejmjiiniieegkebK....",
+    "..KeojfhfcdhjhhjhhjjlhfdfhjjjhfhgjnkgikkiigeigekkgbK....",
+    "..KgllcbcccglmjjmooojdcdffffffdccmpnpmikiieeegkiiniK....",
+    ".KghdcccccdjhhjjloqqlbccdfffffddbeqppnpmkkkceeccgkicK...",
+    ".KgijljhfddljgggjlqqsocaadfffaabiqsqpnkigmiecggeeecbK...",
+    ".KcjjoqolfffddjjllqqsttkbddddbesttsqhicggkgegnnniecK....",
+    "..KjlhllllfflqqoooqsttttebbbbctttttsppppiegiknnnieeK....",
+    "..KholhhhljllllloossttttrbaabntttttsnnhkknkmkikggkeK....",
+    "..KgpqqoojlllloloqqssttsrgbbirrsttsssrprnkimkigikkcK....",
+    "..KgpqsqqolllooqoqqsrsrsrieenprrrsrrnnkikpnkikprnicKK...",
+    "...KjoqsssqoolllllprrrrpniceinpsrrprrpppprpnprrrneabbK..",
+    "...KigmqqssqolfffjjmmnigggeeegiknnnijikmprsssrrpneeecK..",
+    "..KknmmllooqolhfhfhhjjiknpnmmkiggigggimrssrrrrpngceigK..",
+    "..KppkjlhhhjljhhhfhhlmnpppppnppnmiigkprrrrrrpnnniecegK..",
+    ".KkpnmjloolljhffffffhjjmmnkmnnniikknnpnnnnmknkkiggecbK..",
+    ".KmrpmkmopqoolljhhhhhfggggggjgiiiknnnpppnpnnnnmieeggiK..",
+    ".KnpppmmnnoqooooollljhhhggeciegnpnprrrrpppppnnmgcceeeK..",
+    ".KnppnjhjmoqqqqqpoooommjjkiepknrrrrrrrppppppnkigcceecK..",
+    ".KkprpjedhpqqqqpqqqqsqqnrrrnmpprssrrrprpppnpmigeceecbK..",
+    ".KikmnmjgmjmqqqsssqssqssmttsgrrrsrprrrpprppnigcceggcbK..",
+    ".KggmppnmjhmmqqqqqqssssmittsiprsrspprrrpnpnieccegggcbK..",
+    ".KkikppqqojhmmmqqpqqsqpgnqssjoqsqqqooqqppihhdeeggggcbK..",
+    ".KmigknpsqmhhjhmmopqqqhgqqqqllqqqqoqojmmjeedcehiigecbK..",
+    ".KnhegjpppqolhdggjjnmhdjoqqohjoooolmjhggedccdgjjigebbK..",
+    ".KnmgdcglmmolhfdddghhhhlloomhhhlhjhgddcccdggjmmkiecbbK..",
+    "..KjdccccchjjhhddgdgjhljhmmmhhjhhddccdccdhmmmmmggcccK...",
+    "...KgdcbbbcddfdfjhhhghjjjljlghlhhggdddhhhhjmkkggcccK....",
+    "....KdcbbbbbcccddggdghhhjghhdgjhjhjhjhjjmjmmkigcbbK.....",
+    ".....KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK......",
 ]
 
-# Drawn over the open eyes: fur, then one closed-eye line.
+# Drawn over the open eyes: fur, then one closed-eye line. Each entry is the
+# column and row of the patch's top-left pixel, then the patch.
 EYES_SHUT = [
-    "WWWW",
-    "KKKK",
-    "WWWW",
+    ((9, 19), [
+        "............",
+        "..kmkmnm....",
+        ".kmkmnmkm...",
+        "bmkmnmk.knb.",
+        "mbbnmkmkbbm.",
+        "k..bbbbbk.k.",
+        ".n..mknk.km.",
+        "............",
+    ]),
+    ((34, 19), [
+        "............",
+        ".....knkm...",
+        "...mknkmkm..",
+        ".bmknkmkmnmb",
+        ".mbbkmkmnbb.",
+        "m..kbbbbbk.k",
+        "kn.mkmnm.m.n",
+        "............",
+    ]),
 ]
-EYE_SPOTS = [(4, 7), (14, 7)]  # column, row of each eye's top-left pixel
 
+TAIL_SPOT = (44, 32)  # column, row of the tail grid's top-left pixel
 TAIL_UP = [
-    "...KK.",
-    "..KWWK",
-    "..KWWK",
-    "..KWK.",
-    ".KWWK.",
-    "KWWK..",
-    "KKK...",
+    "................KK.........",
+    "...............KbbK........",
+    "..............KbbbbK.......",
+    ".............KbbbbbK.......",
+    "............KibbbbK........",
+    "...........KikkbbK.........",
+    "...........KikkibK.........",
+    "...........KiccceK.........",
+    "...........KeccccK.........",
+    "............KccciiK........",
+    "............KikkkiK........",
+    "............KiikkiK........",
+    ".............KccccK........",
+    "............KeccceK........",
+    "............KiccceK........",
+    "............KikkkiK........",
+    "............KikkiiK........",
+    "............KccciiK........",
+    "..........KKiccccK.........",
+    ".KKKKKKKKKeikkcceK.........",
+    "KiiiieeiiecckkkcK..........",
+    "iikkkcckkkcckiiK...........",
+    "ikkkkcckkkccciK............",
+    "iikkkcckkkceeK.............",
+    "KiiiieeiiieKK..............",
+    ".KKKKKKKKKK................",
 ]
 TAIL_SIDE = [
-    "......",
-    "...KKK",
-    "..KWWK",
-    "..KWK.",
-    ".KWWK.",
-    "KWWK..",
-    "KKK...",
+    "...........................",
+    "...........................",
+    "...........................",
+    ".......................KK..",
+    ".....................KKbbK.",
+    "...................KKbbbbbK",
+    "..................KiibbbbbK",
+    ".................KikkbbbbK.",
+    ".................KikkibKK..",
+    "................KeccciK....",
+    "................KeccceK....",
+    "................KiccceK....",
+    "................KikkiiK....",
+    "................KikkiK.....",
+    "...............KeccciK.....",
+    "...............KcccceK.....",
+    "..............KiikccK......",
+    "..............KikkiiK......",
+    "...........KKKeckkiK.......",
+    ".KKKKKKKKKKiiicccciK.......",
+    "KiiiieeiiicckkkcccK........",
+    "iikkkcckkkcckkkccK.........",
+    "ikkkkcckkkccciieK..........",
+    "iikkkcckkkcceiKK...........",
+    "KiiiieeiiieKKK.............",
+    ".KKKKKKKKKK................",
 ]
 
 BOWL_FULL = [
@@ -119,10 +218,10 @@ ZED = [
 
 
 def sprite(rows, x, y, s, palette=None, fill=None):
-    """Turn a text grid into <rect>s, merging runs of the same colour."""
+    """Turn a text grid into one <path> per colour, merging runs of the same colour."""
     width = len(rows[0])
     assert all(len(r) == width for r in rows), [len(r) for r in rows]
-    out = []
+    runs = {}
     for j, row in enumerate(rows):
         i = 0
         while i < width:
@@ -134,11 +233,9 @@ def sprite(rows, x, y, s, palette=None, fill=None):
             while i + run < width and row[i + run] == ch:
                 run += 1
             colour = fill or (palette or SPRITE)[ch]
-            out.append(
-                f'<rect x="{x + i * s}" y="{y + j * s}" width="{run * s}" height="{s}" fill="{colour}"/>'
-            )
+            runs.setdefault(colour, []).append(f"M{x + i * s} {y + j * s}h{run * s}v{s}h-{run * s}z")
             i += run
-    return "".join(out)
+    return "".join(f'<path fill="{colour}" d="{"".join(d)}"/>' for colour, d in runs.items())
 
 
 def blink(opacity_values, key_times, dur):
@@ -228,8 +325,8 @@ def card(theme, stats):
     sx, sy, sw, sh = 28, 54, 420, 232          # the scene
     ground_h = 30
     ground_y = sy + sh - ground_h
-    s = 7                                      # cat pixel size
-    cat_x, cat_y = sx + 22, ground_y - len(CAT) * s + s
+    s = 3                                      # cat pixel size
+    cat_x, cat_y = sx + 14, ground_y - len(CAT) * s + s
     cat_w = len(CAT[0]) * s
 
     parts = []
@@ -275,10 +372,10 @@ def card(theme, stats):
     parts.append("<g>")
     if not asleep:
         parts.append(
-            f'<animateTransform attributeName="transform" type="translate" values="0 0;0 {-s // 2};0 0" '
+            f'<animateTransform attributeName="transform" type="translate" values="0 0;0 -2;0 0" '
             f'keyTimes="0;0.5;1" dur="1.6s" calcMode="discrete" repeatCount="indefinite"/>'
         )
-    tail_x, tail_y = cat_x + cat_w - 2 * s, cat_y + 11 * s
+    tail_x, tail_y = cat_x + TAIL_SPOT[0] * s, cat_y + TAIL_SPOT[1] * s
     if asleep:
         parts.append(sprite(TAIL_SIDE, tail_x, tail_y, s))
     else:
@@ -287,7 +384,7 @@ def card(theme, stats):
             '<g opacity="0">' + sprite(TAIL_SIDE, tail_x, tail_y, s) + blink("0;1;0", "0;0.5;1", 1.2) + "</g>"
         )
     parts.append(sprite(CAT, cat_x, cat_y, s))
-    shut = "".join(sprite(EYES_SHUT, cat_x + c * s, cat_y + r * s, s) for c, r in EYE_SPOTS)
+    shut = "".join(sprite(patch, cat_x + c * s, cat_y + r * s, s) for (c, r), patch in EYES_SHUT)
     if asleep:
         parts.append(shut)
     else:
