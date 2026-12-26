@@ -17,6 +17,8 @@ import urllib.request
 from pathlib import Path
 from xml.sax.saxutils import escape
 
+import utils.transport
+import utils.session
 LOGIN = os.environ.get("GITHUB_REPOSITORY_OWNER") or "fidahussain123"
 NAME = "fida"
 OUT = Path(__file__).resolve().parent
